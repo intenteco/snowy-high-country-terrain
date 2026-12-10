@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "snowy-high-country-terrain",
+  "domain": "biosphere",
+  "asset_kind": "terrain",
+  "work_packet": "TW-10",
+  "biome_id": "snowy-high-country-alpine",
+  "entity_iri": "https://ecopunk.org/entity/landscape/snowy-high-country-terrain",
+  "entry_source": "source/snowy-high-country-terrain.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

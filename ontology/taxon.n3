@@ -1,0 +1,16 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/landscape/snowy-high-country-terrain> a ecopunk:BiomeTerrain ;
+    dct:title "Snowy High Country Alpine Terrain" ;
+    ecopunk:biomeId "snowy-high-country-alpine" ;
+    ecopunk:hasPlantingCell <https://ecopunk.org/entity/landscape/snowy-high-country-terrain#planting-cell> ;
+    ecopunk:hasRiparianCell <https://ecopunk.org/entity/landscape/snowy-high-country-terrain#riparian-cell> ;
+    ecopunk:groundContact "base_y_0_skirt_1_5m" ;
+    ecopunk:gridSide "17"^^xsd:integer ;
+    ecopunk:authoredNotSurvey "true"^^xsd:boolean ;
+    ecopunk:coarseLat "-36.45"^^xsd:decimal ;
+    ecopunk:coarseLon "148.26"^^xsd:decimal ;
+    ecopunk:epochFrom 2013 ;
+    ecopunk:epochTo 2026 .
