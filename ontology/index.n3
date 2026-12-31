@@ -1,7 +1,7 @@
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/landscape/snowy-high-country-terrain> a ecopunk:BiomeTerrain ;
+<https://ns.civics.au/eco-intent/entity/landscape/snowy-high-country-terrain> a ecopunk:BiomeTerrain ;
     dct:title "Snowy High Country Alpine Terrain" ;
     ecopunk:biomeId "snowy-high-country-alpine" ;
-    ecopunk:primaryLandform <https://ecopunk.org/entity/landscape/snowy-high-country-terrain#landform> .
+    ecopunk:primaryLandform <https://ns.civics.au/eco-intent/entity/landscape/snowy-high-country-terrain#landform> .

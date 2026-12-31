@@ -1,38 +1,73 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/landscape/snowy-high-country-terrain"
-"@type": "HypermediaAssetManifest"
-name: "snowy-high-country-terrain"
-slug: "snowy-high-country-terrain"
-title: "Snowy High Country Alpine Terrain"
-domain: "biosphere"
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/schema/q42#
+  biosphere: https://ns.civics.au/biosphere#
+  cosmos: https://ns.civics.au/cosmos#
+  dct: http://purl.org/dc/terms/
+'@id': https://ns.civics.au/eco-intent/entity/landscape/snowy-high-country-terrain
+'@type':
+- HypermediaAssetManifest
+- biosphere:LandscapeBoundaryTwin
+schema: yaml-ld-q42/v2
+name: snowy-high-country-terrain
+slug: snowy-high-country-terrain
+title: Snowy High Country Alpine Terrain
+domain: landscape
+epistemic_class: empirical
+embodiment_mode: holographic_10d_v2
 fiction: false
+quality_profile: production16
 export_ai_tools: true
-dcterms:title: "Snowy High Country Alpine Terrain"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
-human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
-  moral_rights_protected: true
+dct:creator: Timothy Charles Holborn
+dct:license: CC-BY-NC-ND-4.0
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "authored_hypsometry_skirt_and_six_layer_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
-artifacts:
-  hmc: "dist/snowy-high-country-terrain.hmc"
-  primary_10d: "dist/snowy-high-country-terrain-pbr.10d"
-  gtop_q42: "dist/snowy-high-country-terrain-gtop.q42"
-  lore_q42: "dist/taxon.q42"
+  L0_Continuum: continuous_dem_elevation_regolith_and_bedrock_m64
+  L1_RigidArticulated: static_rigid_terrain_tiles_and_root_clamp_bounds
+  L2_SoftBodyFluid: overland_runoff_infiltration_and_sediment_transport
+  L3_MolecularChemical: mineralogy_soil_cation_exchange_and_weathering
+  L4_CellularBiological: rhizosphere_microbiome_and_soil_organic_carbon
+  L5_EcologicalGeomorphic: catchment_landform_slope_aspect_and_biomes
+  L6_QuantumPhysics: spectral_brdf_reflectance_and_telluric_coupling
+human_rights_governance:
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
+  moral_rights_protected: true
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+artifacts:
+  hmc: dist/snowy-high-country-terrain.hmc
+  primary_10d: dist/snowy-high-country-terrain-pbr.10d
+  film_10d: dist/derivatives/snowy-high-country-terrain-film-h5.10d
+  game_10d: dist/derivatives/snowy-high-country-terrain-game-h4-slim.10d
+  cartoon_10d: dist/derivatives/snowy-high-country-terrain-cartoon.10d
+  custodianship_n3: source/custodianship.n3
+  actuation_vibe: source/actuation.vibe
+spatial_boundaries:
+  aabb_min_m:
+  - -350.0
+  - 12.3855
+  - -350.0
+  aabb_max_m:
+  - 350.0
+  - 194.2801
+  - 350.0
+  coordinate_frame: right_handed_y_up_meters
 provenance:
-  was_derived_from: "urn:sha256:ba2b852865db902f77b4f88c068eeeb88dfff9d8c52b19a288888e8269ac2e43"
-  pre_upgrade_sha256: "ba2b852865db902f77b4f88c068eeeb88dfff9d8c52b19a288888e8269ac2e43"
+  was_derived_from: ba2b852865db902f77b4f88c068eeeb88dfff9d8c52b19a288888e8269ac2e43
+  w5_eco1_hmc_sha256: 2af7acec95d888c4202c835c5bfa5b8a0773c1928bfbd19f895fa7f42826cfb8
+  earth_landmask_source: procedural_dem_or_existing_gis
+  watermarked_textures_removed: false
+maturity_tier: M1
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
