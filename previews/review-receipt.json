@@ -19,7 +19,7 @@
       8.693949699401855,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 3200,
     "vertex_count": 1614,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 54528,
-    "path": "\\/?/<workspace>/eco-intent/snowy-high-country-terrain/dist/snowy-high-country-terrain.10d",
-    "sha256": "d5470d7c650d1fee004def15b4c23be748bd0bb10cda301aae6eb533513af984"
+    "bytes": 483776,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\snowy-high-country-terrain\\subd\\export\\snowy-high-country-terrain-pbr.10d",
+    "sha256": "aa3929c3097b648ea73b63d5a078962bc420894c04e738b394560171ec5523e5"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 641469,
+      "bytes": 4840681,
       "camera_distance_applied": 69.71572875976562,
       "camera_distance_requested": 69.71572875976562,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "aa5f1a4464aae7f0ec3fe06973e8eb77067dc141c4245bf577935ed0a08d364b",
+      "sha256": "9efb7aa76ee8ef76e65d544ef0c2503f0795a72400dd1145d06078f882ba9e6c",
       "width": 2048
     },
     {
-      "bytes": 450520,
+      "bytes": 4809818,
       "camera_distance_applied": 69.71572875976562,
       "camera_distance_requested": 69.71572875976562,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "bc4788541d914d89eca4e122a2d3941919826402d35185efcf4b641442270f27",
+      "sha256": "f33be11b8bf6c3a13498d3da0b6bc0aeba5225a5b6e0324f4fb6ef7642f8cb4f",
       "width": 2048
     },
     {
-      "bytes": 373967,
+      "bytes": 4784778,
       "camera_distance_applied": 69.71572875976562,
       "camera_distance_requested": 69.71572875976562,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "11b244f40e26b055f96c06026cc11dac2e5424179858d2e8386ff927e67f5d50",
+      "sha256": "da148e433f0b52bd3b1c35a1bdb68b7b0aa18b931c90bed4315539a304c80601",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "snowy-high-country-terrain",
-  "inspected_by_generator": false
+  ]
 }
