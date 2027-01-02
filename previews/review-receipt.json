@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 483968,
-    "path": "\\\\?\\C:\\github\\eco-intent\\snowy-high-country-terrain\\dist\\snowy-high-country-terrain-pbr.10d",
+    "path": "snowy-high-country-terrain/dist/snowy-high-country-terrain-pbr.10d",
     "sha256": "af6b73df8db04fe4fff2520e1d7a76f833323934c77ea9e0cb14b6650d38c92d"
   },
   "textures": {
